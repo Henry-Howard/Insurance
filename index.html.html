@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bảo hiểm Thông Minh — Báo giá trong 60 giây</title>
+  <meta name="description" content="Mua bảo hiểm online an tâm – minh bạch – nhanh chóng. Báo giá trong 60 giây, hợp đồng điện tử, bồi thường nhanh.">
+  <meta property="og:title" content="Bảo hiểm Thông Minh — Báo giá trong 60 giây">
+  <meta property="og:description" content="Giải pháp bảo hiểm số: Xe cơ giới, Sức khỏe, Tài sản & Cháy nổ, Du lịch, Doanh nghiệp, TNDS bắt buộc.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#2563eb">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Tailwind custom config (primary color)
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              DEFAULT: '#2563eb',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    /* Smooth transitions for hover/fade */
+    .fade-in { animation: fadein .5s ease-out both; }
+    @keyframes fadein { from { opacity: 0; transform: translateY(8px);} to { opacity: 1; transform: none;} }
+    /* Hide scrollbar for aesthetic sections (optional) */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-slate-50 via-white to-slate-50 text-slate-900">
+  <!-- Header -->
+  <header class="sticky top-0 z-40 backdrop-blur supports-[backdrop-filter]:bg-white/70 bg-white/60 border-b">
+    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2 font-semibold">
+        <i data-lucide="shield-check" class="w-6 h-6"></i>
+        <span>Bảo hiểm Thông Minh</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#san-pham" class="hover:text-primary">Sản phẩm</a>
+        <a href="#uu-diem" class="hover:text-primary">Ưu điểm</a>
+        <a href="#bang-gia" class="hover:text-primary">Bảng giá</a>
+        <a href="#faq" class="hover:text-primary">FAQ</a>
+      </nav>
+      <div class="flex items-center gap-2">
+        <a href="tel:+84901234567" class="hidden sm:inline-flex items-center gap-2 border rounded-md px-3 py-2 text-sm hover:bg-white">
+          <i data-lucide="phone" class="w-4 h-4"></i> <span>0901 234 567</span>
+        </a>
+        <a href="#bao-gia" class="inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-white text-sm hover:opacity-90">
+          <span>Nhận báo giá</span><i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="relative overflow-hidden">
+    <div class="absolute inset-0 -z-10">
+      <div class="absolute -top-20 -right-10 h-72 w-72 rounded-full bg-gradient-to-br from-indigo-200 to-purple-200 blur-3xl opacity-60"></div>
+      <div class="absolute -bottom-16 -left-10 h-72 w-72 rounded-full bg-gradient-to-br from-cyan-200 to-teal-200 blur-3xl opacity-60"></div>
+    </div>
+    <div class="max-w-7xl mx-auto px-4 py-14 md:py-24 grid md:grid-cols-2 gap-10 items-center">
+      <div class="fade-in">
+        <div class="inline-flex items-center gap-2 text-xs font-medium px-3 py-1 rounded-full border bg-white/70 mb-5">
+          <i data-lucide="sparkles" class="w-4 h-4"></i> Mua bảo hiểm online an tâm – minh bạch – nhanh chóng
+        </div>
+        <h1 class="text-3xl md:text-5xl font-bold tracking-tight leading-tight">
+          Bảo hiểm phù hợp cho bạn — <span class="text-primary">Báo giá trong 60 giây</span>
+        </h1>
+        <p class="mt-4 text-base md:text-lg text-slate-600 max-w-xl">
+          Chỉ vài thông tin cơ bản, nhận gợi ý gói bảo hiểm tối ưu cho nhu cầu và ngân sách. Hỗ trợ 1:1 từ chuyên gia, bồi thường nhanh, hợp đồng điện tử.
+        </p>
+        <div class="mt-6 flex flex-wrap gap-4 text-sm">
+          <div class="flex items-center gap-2"><i data-lucide="badge-check" class="w-4 h-4"></i> Chính hãng</div>
+          <div class="flex items-center gap-2"><i data-lucide="users" class="w-4 h-4"></i> Hơn 50.000 khách tin dùng</div>
+          <div class="flex items-center gap-2"><i data-lucide="star" class="w-4 h-4"></i> 4.9/5 hài lòng</div>
+        </div>
+      </div>
+
+      <!-- Quote form -->
+      <div id="bao-gia" class="fade-in">
+        <div class="shadow-xl border border-slate-200/70 rounded-2xl bg-white">
+          <div class="p-6 border-b">
+            <h3 class="text-lg font-semibold flex items-center gap-2">
+              <i data-lucide="shield-check" class="w-5 h-5"></i> Nhận báo giá miễn phí
+            </h3>
+          </div>
+          <form class="p-6 grid grid-cols-1 gap-4" id="quote-form">
+            <div class="grid gap-2">
+              <label for="name" class="text-sm font-medium">Họ & tên</label>
+              <input id="name" name="name" required placeholder="Nguyễn Văn A"
+                     class="h-10 rounded-md border px-3 outline-none focus:ring-2 focus:ring-primary/40"/>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-4">
+              <div class="grid gap-2">
+                <label for="phone" class="text-sm font-medium">Số điện thoại</label>
+                <input id="phone" name="phone" required placeholder="090x xxx xxx"
+                       class="h-10 rounded-md border px-3 outline-none focus:ring-2 focus:ring-primary/40"/>
+              </div>
+              <div class="grid gap-2">
+                <label for="email" class="text-sm font-medium">Email (tuỳ chọn)</label>
+                <input id="email" name="email" type="email" placeholder="ban@domain.com"
+                       class="h-10 rounded-md border px-3 outline-none focus:ring-2 focus:ring-primary/40"/>
+              </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-4">
+              <div class="grid gap-2">
+                <label for="product" class="text-sm font-medium">Loại bảo hiểm</label>
+                <select id="product" name="product" class="h-10 rounded-md border px-3 outline-none focus:ring-2 focus:ring-primary/40">
+                  <option value="car">Xe cơ giới</option>
+                  <option value="liability">TNDS bắt buộc</option>
+                  <option value="health">Sức khỏe</option>
+                  <option value="property">Tài sản & Cháy nổ</option>
+                  <option value="travel">Du lịch</option>
+                  <option value="biz">Doanh nghiệp</option>
+                </select>
+              </div>
+              <div class="grid gap-2">
+                <label for="budget" class="text-sm font-medium">Ngân sách dự kiến (VND/năm)</label>
+                <input id="budget" name="budget" placeholder="ví dụ: 3.000.000"
+                       class="h-10 rounded-md border px-3 outline-none focus:ring-2 focus:ring-primary/40"/>
+              </div>
+            </div>
+
+            <div class="grid gap-2">
+              <label for="note" class="text-sm font-medium">Ghi chú (nhu cầu cụ thể)</label>
+              <textarea id="note" name="note" rows="3" placeholder="Ví dụ: xe 5 chỗ, TNDS + vật chất; nhà phố 2 tầng; gói sức khỏe cho gia đình 3 người..."
+                        class="rounded-md border px-3 py-2 outline-none focus:ring-2 focus:ring-primary/40"></textarea>
+            </div>
+
+            <button type="submit"
+                    class="mt-2 inline-flex items-center justify-center gap-2 rounded-md bg-primary px-4 py-2 text-white text-sm hover:opacity-90">
+              <span>Gửi yêu cầu báo giá</span>
+              <i data-lucide="chevron-right" class="w-4 h-4"></i>
+            </button>
+            <p id="submit-msg" class="hidden text-xs text-green-600">Cảm ơn bạn! Chúng tôi sẽ liên hệ trong ít phút (giờ làm việc).</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trust & Stats -->
+  <section class="max-w-7xl mx-auto px-4 pb-6 md:pb-10">
+    <div class="grid md:grid-cols-4 gap-6 rounded-2xl border bg-white p-6">
+      <div class="flex flex-col items-center text-center">
+        <div class="text-3xl md:text-4xl font-bold tracking-tight">&gt; 50K</div>
+        <div class="text-sm text-slate-500">khách hàng đang được bảo vệ</div>
+      </div>
+      <div class="flex flex-col items-center text-center">
+        <div class="text-3xl md:text-4xl font-bold tracking-tight">24–72h</div>
+        <div class="text-sm text-slate-500">thời gian xử lý bồi thường điển hình</div>
+      </div>
+      <div class="flex flex-col items-center text-center">
+        <div class="text-3xl md:text-4xl font-bold tracking-tight">100%</div>
+        <div class="text-sm text-slate-500">hợp đồng điện tử – lưu trữ an toàn</div>
+      </div>
+      <div class="flex flex-col items-center text-center">
+        <div class="text-3xl md:text-4xl font-bold tracking-tight">63 tỉnh</div>
+        <div class="text-sm text-slate-500">mạng lưới hỗ trợ toàn quốc</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section id="uu-diem" class="max-w-7xl mx-auto px-4 py-12 md:py-16">
+    <div class="max-w-2xl mb-8">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight">Vì sao nên chọn chúng tôi?</h2>
+      <p class="text-slate-600 mt-2">Tập trung vào trải nghiệm minh bạch và tốc độ xử lý – từ tư vấn, ký hợp đồng đến bồi thường.</p>
+    </div>
+    <div class="grid md:grid-cols-4 gap-5">
+      <div class="rounded-2xl border bg-white/70 p-6">
+        <div class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-3">
+          <i data-lucide="shield-check" class="w-6 h-6"></i>
+        </div>
+        <div class="font-semibold mb-1">Bảo vệ toàn diện</div>
+        <p class="text-sm text-slate-600">Nhiều quyền lợi rõ ràng, minh bạch – từ tài sản đến con người.</p>
+      </div>
+      <div class="rounded-2xl border bg-white/70 p-6">
+        <div class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-3">
+          <i data-lucide="clock" class="w-6 h-6"></i>
+        </div>
+        <div class="font-semibold mb-1">Bồi thường nhanh</div>
+        <p class="text-sm text-slate-600">Xử lý hồ sơ 24–72h* tùy trường hợp. Trực tuyến 100%.</p>
+      </div>
+      <div class="rounded-2xl border bg-white/70 p-6">
+        <div class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-3">
+          <i data-lucide="handshake" class="w-6 h-6"></i>
+        </div>
+        <div class="font-semibold mb-1">Đối tác rộng khắp</div>
+        <p class="text-sm text-slate-600">Mạng lưới garage, bệnh viện, chi nhánh trên toàn quốc.</p>
+      </div>
+      <div class="rounded-2xl border bg-white/70 p-6">
+        <div class="w-10 h-10 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-3">
+          <i data-lucide="file-text" class="w-6 h-6"></i>
+        </div>
+        <div class="font-semibold mb-1">Hợp đồng điện tử</div>
+        <p class="text-sm text-slate-600">Ký online, lưu trữ an toàn, tra cứu và gia hạn chỉ 1 chạm.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products (Tabs) -->
+  <section id="san-pham" class="max-w-7xl mx-auto px-4 py-12 md:py-16">
+    <div class="max-w-2xl mb-8">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight">Sản phẩm nổi bật</h2>
+      <p class="text-slate-600 mt-2">Chọn nhu cầu chính của bạn để xem quyền lợi tiêu biểu.</p>
+    </div>
+
+    <div class="w-full">
+      <div id="tabs" class="flex flex-wrap md:flex-nowrap w-full gap-2">
+        <button class="tab-btn rounded-md border px-3 py-2 text-sm flex items-center gap-2" data-tab="car">
+          <i data-lucide="car" class="w-4 h-4"></i> Xe cơ giới
+        </button>
+        <button class="tab-btn rounded-md border px-3 py-2 text-sm flex items-center gap-2" data-tab="property">
+          <i data-lucide="fire-extinguisher" class="w-4 h-4"></i> Tài sản & Cháy nổ
+        </button>
+        <button class="tab-btn rounded-md border px-3 py-2 text-sm flex items-center gap-2" data-tab="health">
+          <i data-lucide="heart-pulse" class="w-4 h-4"></i> Sức khỏe
+        </button>
+        <button class="tab-btn rounded-md border px-3 py-2 text-sm flex items-center gap-2" data-tab="travel">
+          <i data-lucide="plane" class="w-4 h-4"></i> Du lịch
+        </button>
+        <button class="tab-btn rounded-md border px-3 py-2 text-sm flex items-center gap-2" data-tab="biz">
+          <i data-lucide="building-2" class="w-4 h-4"></i> Doanh nghiệp
+        </button>
+        <button class="tab-btn rounded-md border px-3 py-2 text-sm flex items-center gap-2" data-tab="liability">
+          <i data-lucide="landmark" class="w-4 h-4"></i> TNDS bắt buộc
+        </button>
+      </div>
+
+      <!-- Tab contents -->
+      <div class="mt-6 grid md:grid-cols-3 gap-6">
+        <div class="md:col-span-2 rounded-2xl border bg-white p-6 tab-content" id="tab-car">
+          <h3 class="text-lg font-semibold flex items-center gap-2 mb-4"><i data-lucide="car" class="w-5 h-5"></i> Quyền lợi tiêu biểu</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> TNDS bắt buộc/ tự nguyện</li>
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> Vật chất xe – thủy kích</li>
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> Mất cắp bộ phận – cứu hộ 24/7</li>
+          </ul>
+          <p class="text-xs text-slate-500 mt-3">*Quyền lợi có thể thay đổi tuỳ gói & nhà bảo hiểm. Vui lòng để lại thông tin để được tư vấn chi tiết.</p>
+        </div>
+        <div class="rounded-2xl border bg-white p-6">
+          <h3 class="text-lg font-semibold">Báo phí nhanh</h3>
+          <ul class="space-y-2 text-sm mt-2">
+            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4"></i> 3–5 phương án tối ưu</li>
+            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4"></i> So sánh quyền lợi – phí – loại trừ</li>
+            <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4"></i> Hỗ trợ thủ tục bồi thường</li>
+          </ul>
+          <a href="#bao-gia" class="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-4 py-2 text-white text-sm hover:opacity-90 mt-4 w-full">Nhận báo giá</a>
+        </div>
+
+        <!-- Other tabs -->
+        <div class="md:col-span-2 rounded-2xl border bg-white p-6 tab-content hidden" id="tab-property">
+          <h3 class="text-lg font-semibold flex items-center gap-2 mb-4"><i data-lucide="fire-extinguisher" class="w-5 h-5"></i> Quyền lợi tiêu biểu</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> Nhà ở, kho xưởng, cửa hàng</li>
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> Cháy, nổ, thiên tai, gián đoạn kinh doanh</li>
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> Bảo hiểm trách nhiệm công cộng</li>
+          </ul>
+          <p class="text-xs text-slate-500 mt-3">*Quyền lợi có thể thay đổi tuỳ gói & nhà bảo hiểm.</p>
+        </div>
+
+        <div class="md:col-span-2 rounded-2xl border bg-white p-6 tab-content hidden" id="tab-health">
+          <h3 class="text-lg font-semibold flex items-center gap-2 mb-4"><i data-lucide="heart-pulse" class="w-5 h-5"></i> Quyền lợi tiêu biểu</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> Nằm viện – phẫu thuật – thai sản*</li>
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> Thanh toán trực tiếp tại BV liên kết</li>
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> Gói cá nhân/ gia đình/ doanh nghiệp</li>
+          </ul>
+          <p class="text-xs text-slate-500 mt-3">*Tùy điều khoản từng gói.</p>
+        </div>
+
+        <div class="md:col-span-2 rounded-2xl border bg-white p-6 tab-content hidden" id="tab-travel">
+          <h3 class="text-lg font-semibold flex items-center gap-2 mb-4"><i data-lucide="plane" class="w-5 h-5"></i> Quyền lợi tiêu biểu</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> Trong nước & quốc tế</li>
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> Hỗ trợ y tế khẩn cấp – thất lạc hành lý</li>
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> Xin visa dễ dàng hơn</li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-2 rounded-2xl border bg-white p-6 tab-content hidden" id="tab-biz">
+          <h3 class="text-lg font-semibold flex items-center gap-2 mb-4"><i data-lucide="building-2" class="w-5 h-5"></i> Quyền lợi tiêu biểu</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> TNDS doanh nghiệp, Bảo hiểm tài sản</li>
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> Hàng hóa vận chuyển, tai nạn lao động</li>
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> Rủi ro mạng & trách nhiệm nghề nghiệp</li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-2 rounded-2xl border bg-white p-6 tab-content hidden" id="tab-liability">
+          <h3 class="text-lg font-semibold flex items-center gap-2 mb-4"><i data-lucide="landmark" class="w-5 h-5"></i> Quyền lợi tiêu biểu</h3>
+          <ul class="space-y-3 text-sm">
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> Xe máy, ô tô – mua online 2 phút</li>
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> Cấp e-Policy tức thì</li>
+            <li class="flex items-start gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 mt-0.5"></i> Tra cứu & xuất hóa đơn điện tử</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="bang-gia" class="max-w-7xl mx-auto px-4 py-12 md:py-16">
+    <div class="max-w-2xl mb-8">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight">Bảng giá tham khảo</h2>
+      <p class="text-slate-600 mt-2">Phí thực tế phụ thuộc loại xe/tuổi tài sản/giới hạn quyền lợi… Liên hệ để nhận báo giá chính xác.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <!-- Basic -->
+      <div class="rounded-2xl border bg-white p-6">
+        <div class="text-lg font-semibold">Cơ bản</div>
+        <div class="text-2xl font-semibold mt-1">từ 1.2 triệu/năm</div>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4"></i> TNDS bắt buộc</li>
+          <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4"></i> Hỗ trợ tai nạn cơ bản</li>
+          <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4"></i> CSKH giờ hành chính</li>
+        </ul>
+        <a href="#bao-gia" class="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-4 py-2 text-white text-sm hover:opacity-90 mt-5 w-full">Chọn gói này</a>
+      </div>
+
+      <!-- Popular -->
+      <div class="rounded-2xl border border-primary bg-white p-6 shadow-lg">
+        <div class="flex items-center justify-between">
+          <div class="text-lg font-semibold">Nâng cao</div>
+          <span class="text-xs px-2 py-1 rounded-full bg-primary/10 text-primary">Phổ biến</span>
+        </div>
+        <div class="text-2xl font-semibold mt-1">từ 3.5 triệu/năm</div>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4"></i> TNDS + vật chất xe</li>
+          <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4"></i> Cứu hộ 24/7 (giới hạn)</li>
+          <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4"></i> Miễn thường linh hoạt</li>
+        </ul>
+        <a href="#bao-gia" class="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-4 py-2 text-white text-sm hover:opacity-90 mt-5 w-full">Chọn gói này</a>
+      </div>
+
+      <!-- Full -->
+      <div class="rounded-2xl border bg-white p-6">
+        <div class="text-lg font-semibold">Toàn diện</div>
+        <div class="text-2xl font-semibold mt-1">từ 6.9 triệu/năm</div>
+        <ul class="mt-4 space-y-2 text-sm">
+          <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4"></i> Quyền lợi mở rộng</li>
+          <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4"></i> Mất cắp bộ phận</li>
+          <li class="flex items-center gap-2"><i data-lucide="check-circle-2" class="w-4 h-4"></i> Garage liên kết chính hãng</li>
+        </ul>
+        <a href="#bao-gia" class="inline-flex items-center justify-center gap-2 rounded-md bg-primary px-4 py-2 text-white text-sm hover:opacity-90 mt-5 w-full">Chọn gói này</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="max-w-7xl mx-auto px-4 py-12 md:py-16">
+    <div class="max-w-2xl mb-8">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight">Khách hàng nói gì?</h2>
+      <p class="text-slate-600 mt-2">Niềm tin của bạn là động lực để chúng tôi làm tốt hơn mỗi ngày.</p>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="rounded-2xl border bg-white p-6 text-sm">
+        <p>“Mua online tiện, hợp đồng gửi ngay. Nhân viên hỗ trợ cực nhiệt tình!”</p>
+        <div class="mt-4 flex items-center gap-2 text-xs text-slate-500">
+          <i data-lucide="star" class="w-4 h-4"></i> Đánh giá 5/5
+        </div>
+      </div>
+      <div class="rounded-2xl border bg-white p-6 text-sm">
+        <p>“Va chạm nhỏ được hướng dẫn hồ sơ rõ ràng, bồi thường về rất nhanh.”</p>
+        <div class="mt-4 flex items-center gap-2 text-xs text-slate-500">
+          <i data-lucide="star" class="w-4 h-4"></i> Đánh giá 5/5
+        </div>
+      </div>
+      <div class="rounded-2xl border bg-white p-6 text-sm">
+        <p>“So sánh 3 phương án – quyết định dễ và tiết kiệm hơn so với trước.”</p>
+        <div class="mt-4 flex items-center gap-2 text-xs text-slate-500">
+          <i data-lucide="star" class="w-4 h-4"></i> Đánh giá 5/5
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ with details/summary (no JS needed) -->
+  <section id="faq" class="max-w-7xl mx-auto px-4 py-12 md:py-16">
+    <div class="max-w-2xl mb-6">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight">Câu hỏi thường gặp</h2>
+      <p class="text-slate-600 mt-2">Không thấy câu trả lời? Gọi <a class="underline" href="tel:+84901234567">0901 234 567</a> hoặc nhắn Zalo.</p>
+    </div>
+    <div class="max-w-3xl">
+      <details class="border-b py-4" open>
+        <summary class="cursor-pointer text-left font-medium">Tôi nhận hợp đồng sau bao lâu?</summary>
+        <p class="mt-2 text-slate-600">Ngay sau khi thanh toán, hợp đồng điện tử (e-Policy) gửi về email/Zalo trong 1–3 phút. Bản cứng (nếu cần) sẽ được chuyển phát nhanh trong 1–3 ngày làm việc.</p>
+      </details>
+      <details class="border-b py-4">
+        <summary class="cursor-pointer text-left font-medium">Bồi thường diễn ra như thế nào?</summary>
+        <p class="mt-2 text-slate-600">Khai báo tổn thất online, gửi hồ sơ ảnh/chứng từ; đội ngũ giám định liên hệ trong giờ hành chính (hoặc 24/7 với gói hỗ trợ). Thời gian giải quyết điển hình 24–72h tùy trường hợp.</p>
+      </details>
+      <details class="border-b py-4">
+        <summary class="cursor-pointer text-left font-medium">Tôi có thể trả góp phí bảo hiểm không?</summary>
+        <p class="mt-2 text-slate-600">Có. Hỗ trợ chia nhỏ phí theo quý/6 tháng hoặc qua thẻ tín dụng (tùy đối tác thanh toán).</p>
+      </details>
+      <details class="border-b py-4">
+        <summary class="cursor-pointer text-left font-medium">Có xuất hóa đơn GTGT không?</summary>
+        <p class="mt-2 text-slate-600">Có. Điền thông tin doanh nghiệp trong form báo giá hoặc liên hệ hotline để được hỗ trợ xuất hóa đơn điện tử.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="max-w-7xl mx-auto px-4 pb-16">
+    <div class="rounded-2xl bg-gradient-to-br from-primary/10 to-emerald-50 p-8 md:p-12 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div>
+        <h3 class="text-xl md:text-2xl font-semibold">Sẵn sàng được bảo vệ tốt hơn?</h3>
+        <p class="text-sm text-slate-600 mt-1">Để lại thông tin – chuyên viên sẽ gọi tư vấn trong 5–15 phút (giờ HC).</p>
+      </div>
+      <div class="flex items-center gap-3">
+        <a href="tel:+84901234567" class="inline-flex items-center gap-2 border rounded-md px-4 py-2 text-sm hover:bg-white">
+          <i data-lucide="phone" class="w-4 h-4"></i> Gọi ngay
+        </a>
+        <a href="#bao-gia" class="inline-flex items-center gap-2 rounded-md bg-primary px-4 py-2 text-white text-sm hover:opacity-90">
+          Nhận báo giá
+        </a>
+      </div>
+    </div>
+    <p class="mt-4 text-xs text-slate-500">*Thông tin về thời gian xử lý và quyền lợi chỉ mang tính tham khảo. Điều khoản cụ thể theo quy tắc/điều khoản của nhà bảo hiểm và pháp luật hiện hành.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t bg-white">
+    <div class="max-w-7xl mx-auto px-4 py-8 grid md:grid-cols-4 gap-6 text-sm">
+      <div>
+        <div class="flex items-center gap-2 font-semibold"><i data-lucide="shield-check" class="w-5 h-5"></i> Bảo hiểm Thông Minh</div>
+        <p class="mt-2 text-slate-600">Giải pháp bảo hiểm số – minh bạch, nhanh chóng, đồng hành khi cần.</p>
+      </div>
+      <div>
+        <div class="font-semibold mb-2">Liên hệ</div>
+        <ul class="space-y-1 text-slate-600">
+          <li class="flex items-center gap-2"><i data-lucide="phone" class="w-4 h-4"></i> <a href="tel:+84901234567">0901 234 567</a></li>
+          <li class="flex items-center gap-2"><i data-lucide="mail" class="w-4 h-4"></i> support@baohiem.vn</li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-semibold mb-2">Sản phẩm</div>
+        <ul class="space-y-1 text-slate-600">
+          <li>Xe cơ giới</li>
+          <li>Sức khỏe</li>
+          <li>Tài sản & Cháy nổ</li>
+          <li>Du lịch</li>
+          <li>Doanh nghiệp</li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-semibold mb-2">Pháp lý</div>
+        <ul class="space-y-1 text-slate-600">
+          <li>Điều khoản sử dụng</li>
+          <li>Chính sách quyền riêng tư</li>
+          <li>Chính sách bồi thường</li>
+        </ul>
+      </div>
+    </div>
+    <div class="border-t py-4 text-center text-xs text-slate-500">© <span id="y"></span> BaoHiem Smart. All rights reserved.</div>
+  </footer>
+
+  <script>
+    // Replace Lucide placeholders with SVGs
+    window.addEventListener('DOMContentLoaded', () => {
+      if (window.lucide && window.lucide.createIcons) {
+        window.lucide.createIcons();
+      }
+      document.getElementById('y').textContent = new Date().getFullYear();
+
+      // Tabs
+      const tabButtons = document.querySelectorAll('.tab-btn');
+      const tabContents = document.querySelectorAll('.tab-content');
+      const activate = (key) => {
+        tabButtons.forEach(b => {
+          if (b.dataset.tab === key) {
+            b.classList.add('bg-primary', 'text-white', 'border-primary');
+          } else {
+            b.classList.remove('bg-primary', 'text-white', 'border-primary');
+          }
+        });
+        tabContents.forEach(c => {
+          c.classList.toggle('hidden', c.id !== 'tab-' + key);
+        });
+      };
+      // default
+      activate('car');
+      tabButtons.forEach(b => b.addEventListener('click', () => activate(b.dataset.tab)));
+
+      // Form handler (demo only)
+      const form = document.getElementById('quote-form');
+      const msg  = document.getElementById('submit-msg');
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const data = new FormData(form);
+        const name = data.get('name');
+        const phone = data.get('phone');
+        alert(`Đã nhận yêu cầu báo giá!\\nKhách hàng: ${name}\\nSĐT: ${phone}.\\nChúng tôi sẽ liên hệ trong ít phút.`);
+        msg.classList.remove('hidden');
+        form.reset();
+        setTimeout(() => msg.classList.add('hidden'), 5000);
+      });
+    });
+  </script>
+</body>
+</html>
